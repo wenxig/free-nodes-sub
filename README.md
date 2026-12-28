@@ -29,4 +29,4 @@ https://raw.githubusercontent.com/wenxig/free-nodes-sub/refs/heads/main/data/sub
 ## 其他节点
 
 [![Alvin9999的节点抓取](https://wenxig-grs.vercel.app/api/pin/?username=wenxig&repo=dongtai-sub&theme=transparent)](https://github.com/wenxig/dongtai-sub)
-更新于 2026-12-28 11:51:07
+更新于 2026-12-28 20:53:35
